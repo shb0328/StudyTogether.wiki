@@ -1,1 +1,2 @@
-Welcome to the StudyTogether wiki!
+# 이번주 알고리즘 문제 저장소
+주차별 위키 페이지에 문제 이름과 링크를 매주 일요일까지 입력해주세요.
